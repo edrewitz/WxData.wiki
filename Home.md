@@ -262,7 +262,7 @@ For more information on configuring proxies: https://requests.readthedocs.io/en/
 
 22) [Download all 50 Ensemble Members of the ECMWF IFS Ensemble for 2-Meter Temperature Using the Open-Meteo API and Make an Ensemble Spaghetti Plot](https://github.com/edrewitz/WxData-JupyterLab-Examples/blob/main/ecmwf_ifs_ens_spaghetti.ipynb)
 
-*Advanced Users*
+### Advanced Users
 
 1) [Using the `client` module to download the latest HadCRUT5 Analysis netCDF file and open this dataset in xarray](https://github.com/edrewitz/WxData-JupyterLab-Examples/blob/main/hadcrut5.ipynb)
 
@@ -274,7 +274,7 @@ For more information on configuring proxies: https://requests.readthedocs.io/en/
 
 ## WxData Documentation
 
-***Documentation Sections***
+### Documentation Sections
 
 1. [End-To-End Data Clients](https://github.com/edrewitz/WxData?tab=readme-ov-file#end-to-end-data-clients)
 2. [Raw Data Clients](https://github.com/edrewitz/WxData?tab=readme-ov-file#raw-data-clients)
@@ -284,7 +284,7 @@ For more information on configuring proxies: https://requests.readthedocs.io/en/
 6. [Automated Python Workflow Tools](https://github.com/edrewitz/WxData?tab=readme-ov-file#automated-python-workflow-tools)
 7. [Open-Meteo API](https://github.com/edrewitz/WxData/blob/main/README.md#open-meteo-api)
 
-### End-To-End Data Clients
+#### End-To-End Data Clients
 
 ***Global Forecast System (GFS)***
 1. [GFS0P25](https://edrewitz.github.io/WxData/GFS0P25)
@@ -355,7 +355,7 @@ For more information on configuring proxies: https://requests.readthedocs.io/en/
 
 -----------------------------
 
-### Post-Processors
+#### Post-Processors
 
 ***GFS Post-Processing***
 1. [Primary GFS Post-Processing](https://github.com/edrewitz/WxData/blob/main/Documentation/Primary%20GFS%20Post%20Processing.md)
@@ -389,7 +389,7 @@ For more information on configuring proxies: https://requests.readthedocs.io/en/
 
 -----------------------------------------------
 
-### Raw Data Clients
+#### Raw Data Clients
 
 ***xmACIS2 Climate Data***
 1. [xmACIS2 Client](https://github.com/edrewitz/WxData/blob/main/Documentation/xmacis2_client.md)
@@ -411,7 +411,7 @@ For more information on configuring proxies: https://requests.readthedocs.io/en/
 
 ---------------------------------------------------------------
 
-### Data Querying Tools
+#### Data Querying Tools
 
 ***Pixel Query***
 1. [pixel_query](https://github.com/edrewitz/WxData/blob/main/Documentation/pixel_query.md)
@@ -421,7 +421,7 @@ For more information on configuring proxies: https://requests.readthedocs.io/en/
 
 --------------------------------------------------
 
-### Data Transformation & Gap Filling Tools
+#### Data Transformation & Gap Filling Tools
 
 ***Cyclic Points For Hemispheric Plots***
 1. [Cyclic Points](https://github.com/edrewitz/wxdata/blob/main/Documentation/cyclic_point.md#using-wxdata-to-add-cyclic-points-for-hemispheric-plots)
@@ -434,7 +434,7 @@ For more information on configuring proxies: https://requests.readthedocs.io/en/
 
 ------------------------------------------
 
-### Automated Python Workflow Tools
+#### Automated Python Workflow Tools
 
 ***Running External Python Scripts In Your Workflow***
 
@@ -442,7 +442,7 @@ For more information on configuring proxies: https://requests.readthedocs.io/en/
 
 ---------------------------------------
 
-### Open-Meteo API
+#### Open-Meteo API
 
 ***Current Weather***
 1. [Current Weather](https://github.com/edrewitz/WxData/blob/main/Documentation/open%20meteo%20api%20current%20weather.md#open-meteo-api-current-weather)
