@@ -168,7 +168,7 @@ proxies={
         'https':'http://your-proxy-address:port'
         }
 
-sounding_data = get_observed_sounding_data('nkx', proxies=proxies)
+data = sounding_data = get_observed_sounding_data('nkx', proxies=proxies)
 ```
 
 Example: We want to download the ECMWF IFS Data:
@@ -182,7 +182,7 @@ from wxdata import get_observed_sounding_data
 
 proxies="https://your-proxy-address:port"
 
-ds = ecmwf_ifs(proxies=proxies)
+data = ecmwf_ifs(proxies=proxies)
 ```
 
 <img src="https://github.com/edrewitz/WxData/blob/main/diagrams/proxy.png?raw=true" width="500" alt="Alt text" /> 
