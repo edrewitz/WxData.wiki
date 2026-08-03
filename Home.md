@@ -740,23 +740,30 @@ import wxdata.client.client as client
 
 """
 ***************************************************************************
-This section hosts the various Python interfaces for the Open-Meteo API.
 
-This API can be found at: https://open-meteo.com/
+
+************  This section hosts the different API Interfaces.  ***********
+
+
 ***************************************************************************
 """
-#############################
-### Weather Forecast Data ###
-#############################
+#######################
+### Open-Meteo API ###
+#######################
+
+# Open-Meteo API: https://open-meteo.com/
+
+### Weather Forecasts ###
 
 # - NOAA/NCEP Models
 # - ECMWF Models
-# - DWD Models
+# - Deutscher Wetterdienst (DWD) Models
 # - Meteo-France Models
 # - CMC Models
 # - Japan Meteorological Agency (JMA) Models
 # - UK Met Office (UKMO)
 # - Current Weather (Model Mosaic)
+# - Google (Weather Next 2 Ensemble)
 import wxdata.open_meteo_api.weather_forecasts.noaa as open_meteo_api_noaa
 import wxdata.open_meteo_api.weather_forecasts.ecmwf as open_meteo_api_ecmwf
 import wxdata.open_meteo_api.weather_forecasts.dwd as open_meteo_api_dwd
@@ -765,6 +772,44 @@ import wxdata.open_meteo_api.weather_forecasts.cmc as open_meteo_api_cmc
 import wxdata.open_meteo_api.weather_forecasts.jma as open_meteo_api_jma
 import wxdata.open_meteo_api.weather_forecasts.ukmo as open_meteo_api_ukmo
 import wxdata.open_meteo_api.weather_forecasts.current_weather as open_meteo_api_current_weather
+import wxdata.open_meteo_api.weather_forecasts.google as open_meteo_api_google
+
+### Seasonal Forecasts (ECMWF EC46 & SEAS5) ###
+
+# - Daily Data (EC46 & SEAS5)
+# - Weekly Data (EC46)
+# - Monthly Data (SEAS5)
+import wxdata.open_meteo_api.seasonal_forecasts.ecmwf_daily as open_meteo_api_ecmwf_seasonal_forecasts_daily
+import wxdata.open_meteo_api.seasonal_forecasts.ecmwf_weekly as open_meteo_api_ecmwf_seasonal_forecasts_weekly
+import wxdata.open_meteo_api.seasonal_forecasts.ecmwf_monthly as open_meteo_api_ecmwf_seasonal_forecasts_monthly
+
+### Climate Data ###
+import wxdata.open_meteo_api.climate.climate_data as open_meteo_api_climate_data
+
+### Air Quality Information ###
+import wxdata.open_meteo_api.air_quality.cams as open_meteo_api_air_quality
+
+### Marine Forecasts ###
+# - Meteo-France
+# - Deutscher Wetterdienst (DWD)
+# - ECMWF
+# - NOAA
+import wxdata.open_meteo_api.marine_forecasts.meteo_france as open_meteo_api_meteo_france_marine
+import wxdata.open_meteo_api.marine_forecasts.dwd as open_meteo_api_dwd_marine
+import wxdata.open_meteo_api.marine_forecasts.ecmwf as open_meteo_api_ecmwf_marine
+import wxdata.open_meteo_api.marine_forecasts.noaa as open_meteo_api_noaa_marine
+
+### Solar Radiation Forecasts ### 
+import wxdata.open_meteo_api.solar_radiation.solar_radiation as open_meteo_api_solar_radiation
+
+###################
+### Air-Now API ###
+###################
+
+# Air-Now API: https://docs.airnowapi.org/
+
+# - Observations
+import wxdata.airnow_api.observations as air_now_observations
 
 ```
 -------------------------------------------
