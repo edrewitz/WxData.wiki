@@ -539,6 +539,7 @@ For more information on configuring proxies: https://requests.readthedocs.io/en/
 
 ##### ***Observations***
 1. [Get Current Data Bounding Box](https://edrewitz.github.io/WxData/air%20now%20api%20observations)
+2. [Get Historical Data Bounding Box](https://edrewitz.github.io/WxData/air%20now%20api%20historical%20observations)
 
 ---------------------------------------
 
