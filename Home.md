@@ -444,10 +444,11 @@ For more information on configuring proxies: https://requests.readthedocs.io/en/
 
 #### Open-Meteo API
 
-##### ***Current Weather***
+#### Weather Forecasts 
+###### ***Current Weather***
 1. [Current Weather](https://edrewitz.github.io/WxData/open%20meteo%20api%20current%20weather)
 
-##### ***National Oceanic and Atmospheric Administrationn (NOAA)***
+###### ***National Oceanic and Atmospheric Administrationn (NOAA)***
 1. [GFS](https://edrewitz.github.io/WxData/open%20meteo%20api%20noaa%20gfs)
 2. [GEFS](https://edrewitz.github.io/WxData/open%20meteo%20api%20noaa%20gefs)
 3. [AIGFS](https://edrewitz.github.io/WxData/open%20meteo%20api%20noaa%20aigfs)
@@ -455,31 +456,31 @@ For more information on configuring proxies: https://requests.readthedocs.io/en/
 5. [HGEFS](https://edrewitz.github.io/WxData/open%20meteo%20api%20noaa%20hgefs)
 6. [NBM](https://edrewitz.github.io/WxData/open%20meteo%20api%20noaa%20nbm)
 
-##### ***European Centre for Medium-Range Weather Forecasts (ECMWF)***
+###### ***European Centre for Medium-Range Weather Forecasts (ECMWF)***
 1. [IFS](https://edrewitz.github.io/WxData/open%20meteo%20api%20ecmwf%20ifs)
 2. [AIFS](https://edrewitz.github.io/WxData/open%20meteo%20api%20ecmwf%20aifs)
 3. [IFS HRES](https://edrewitz.github.io/WxData/open%20meteo%20api%20ecmwf%20ifs%20hres)
 4. [IFS Ensemble](https://edrewitz.github.io/WxData/open%20meteo%20api%20ecmwf%20ifs%20ens)
 5. [AIFS Ensemble](https://edrewitz.github.io/WxData/open%20meteo%20api%20ecmwf%20aifs%20ens)
 
-##### ***Canadian Meteorological Centre (CMC)***
+###### ***Canadian Meteorological Centre (CMC)***
 1. [GEM](https://edrewitz.github.io/WxData/open%20meteo%20api%20cmc%20gem)
 2. [GEM Ensemble](https://edrewitz.github.io/WxData/open%20meteo%20api%20cmc%20gem%20ens)
 
-##### ***Deutscher Wetterdienst (DWD)***
+###### ***Deutscher Wetterdienst (DWD)***
 1. [ICON](https://edrewitz.github.io/WxData/open%20meteo%20api%20dwd%20icon)
 2. [ICON EPS](https://edrewitz.github.io/WxData/open%20meteo%20api%20dwd%20icon%20eps)
 
-##### ***Meteo-France***
+###### ***Meteo-France***
 1. [ARPEGE](https://edrewitz.github.io/WxData/open%20meteo%20api%20meteo%20france%20arpege)
 
-##### ***Japan Meteorological Agency (JMA)***
+###### ***Japan Meteorological Agency (JMA)***
 1. [JMA](https://edrewitz.github.io/WxData/open%20meteo%20api%20jma%20jma)
 
-##### ***UK Met Office (UKMO)***
+###### ***UK Met Office (UKMO)***
 1. [UKMO Global Ensemble](https://edrewitz.github.io/WxData/open%20meteo%20api%20ukmo%20global%20ens)
 
-##### ***Google***
+###### ***Google***
 1. [Weather Next 2 All Ensemble Members](https://edrewitz.github.io/WxData/open%20meteo%20api%20google%20weather%20next%202%20members)
 2. [Weather Next 2 Ensemble Mean](https://edrewitz.github.io/WxData/open%20meteo%20api%20google%20weather%20next%202%20ensemble%20mean)
 
