@@ -444,7 +444,7 @@ For more information on configuring proxies: https://requests.readthedocs.io/en/
 
 #### Open-Meteo API
 
-#### Weather Forecasts 
+##### Weather Forecasts 
 ###### ***Current Weather***
 1. [Current Weather](https://edrewitz.github.io/WxData/open%20meteo%20api%20current%20weather)
 
