@@ -484,6 +484,29 @@ For more information on configuring proxies: https://requests.readthedocs.io/en/
 1. [Weather Next 2 All Ensemble Members](https://edrewitz.github.io/WxData/open%20meteo%20api%20google%20weather%20next%202%20members)
 2. [Weather Next 2 Ensemble Mean](https://edrewitz.github.io/WxData/open%20meteo%20api%20google%20weather%20next%202%20ensemble%20mean)
 
+##### Marine Forecasts
+
+###### ***National Oceanic and Atmospheric Administrationn (NOAA)***
+
+###### ***European Centre for Medium-Range Weather Forecasts (ECMWF)***
+
+###### ***Meteo-France***
+
+###### ***Deutscher Wetterdienst (DWD)***
+
+##### Seasonal Forecasts
+
+##### Climate Analysis & Forecasts
+
+##### Air Quality Forecasts
+
+##### Solar Radiation Forecasts
+
+
+
+
+
+
 ---------------------------------------
 
 ## Importing Functions from WxData
