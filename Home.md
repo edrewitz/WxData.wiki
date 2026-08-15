@@ -29,23 +29,23 @@ A Python package consisting of the following:
 
 # Table of Contents
 
-1) [Installation Instructions](https://edrewitz.github.io/WxData/#installation-instructions)
+1) [Installation Instructions](https://github.com/edrewitz/WxData/wiki#installation-instructions)
 
-2) [Server List (For End-To-End Clients That Can Rotate Between Servers)](https://edrewitz.github.io/WxData/#server-list)
+2) [Server List (For End-To-End Clients That Can Rotate Between Servers)](https://github.com/edrewitz/WxData/wiki#server-list)
 
-3) [Proxy Server Configuration](https://edrewitz.github.io/WxData/#proxy-server-configuration)
+3) [Proxy Server Configuration](https://github.com/edrewitz/WxData/wiki#proxy-server-configuration)
 
-4) [What makes WxData unique among various meteorological Python packages?](https://edrewitz.github.io/WxData/#what-makes-wxdata-unique-among-various-meteorological-python-packages)
+4) [What makes WxData unique among various meteorological Python packages?](https://github.com/edrewitz/WxData/wiki#what-makes-wxdata-unique-among-various-meteorological-python-packages)
 
-5) [WxData Tutorials](https://edrewitz.github.io/WxData/#wxdata-tutorials)
+5) [WxData Tutorials](https://github.com/edrewitz/WxData/wiki#wxdata-tutorials)
 
-6) [WxData Documentation](https://edrewitz.github.io/WxData/#wxdata-documentation)
+6) [WxData Documentation](https://github.com/edrewitz/WxData/wiki#wxdata-documentation)
 
-7) [Importing Functions from WxData](https://edrewitz.github.io/WxData/#importing-functions-from-wxdata)
+7) [Importing Functions from WxData](https://github.com/edrewitz/WxData/wiki#importing-functions-from-wxdata)
 
-8) [Citations](https://edrewitz.github.io/WxData/#citations)
+8) [Citations](https://github.com/edrewitz/WxData/wiki#citations)
 
-9) [Data Sources]()
+9) [Data Sources](https://github.com/edrewitz/WxData/wiki#data-sources)
 
 
 ## Installation Instructions
