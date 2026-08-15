@@ -315,6 +315,9 @@ For more information on configuring proxies: https://requests.readthedocs.io/en/
 2. [AIGEFS Members (Surface Parameters)](https://edrewitz.github.io/WxData/aigefs_surface_members)
 3. [AIGEFS Ensemble Mean & Ensemble Spread](https://edrewitz.github.io/WxData/aigefs_single)
 
+##### ***Canadian Meteorological Centre***
+1. [GDPS](https://edrewitz.github.io/WxData/gdps)
+
 ##### ***ECMWF Open Data***
 1. [ECMWF IFS](https://edrewitz.github.io/WxData/ECMWF_IFS)
 2. [ECMWF IFS Ensemble](https://edrewitz.github.io/WxData/ECMWF%20IFS%20Ensemble)
