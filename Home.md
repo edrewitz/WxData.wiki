@@ -345,7 +345,7 @@ For more information on configuring proxies: https://requests.readthedocs.io/en/
 2. [RTMA Comparison](https://edrewitz.github.io/WxData/rtma%20comparison)
 
 ##### ***NOAA Storm Prediction Center Outlooks/Climate Prediction Center Outlooks/National Weather Service Forecasts***
-1. [Get NDFD Grids](https://edrewitz.github.io/WxData/noaa)
+1. [Get NDFD Grids](https://edrewitz.github.io/WxData/ndfd)
 2. [Climate Prediction Center Outlooks](https://edrewitz.github.io/WxData/cpc_outlooks)
 
 ##### ***METAR Observations***
